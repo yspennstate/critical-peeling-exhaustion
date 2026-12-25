@@ -1,5 +1,7 @@
 # Filled-in peeling explorations exhaust every critical Boltzmann planar map
 
+Zenodo: [doi:10.5281/zenodo.24070248](https://doi.org/10.5281/zenodo.24070248) (all versions).
+
 Yitzchak Shmalo
 
 This repository contains the paper and the computations for the following result. Let **q** be an admissible critical weight sequence for bipartite Boltzmann planar maps. For every finite boundary length and every peeling algorithm that never stops, the filled-in peeling exploration of the infinite **q**-Boltzmann map with a boundary discovers the whole map almost surely.
