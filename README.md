@@ -1,5 +1,7 @@
 # Filled-in peeling explorations exhaust every critical Boltzmann planar map
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24070248](https://doi.org/10.5281/zenodo.24070248) (all versions).
 
 Yitzchak Shmalo
